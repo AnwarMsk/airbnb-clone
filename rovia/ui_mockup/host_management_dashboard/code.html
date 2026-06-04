@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Host Portal - Overview</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#8f1013",
+                        "on-secondary-container": "#3c6a6d",
+                        "tertiary-fixed-dim": "#c9c6c3",
+                        "on-primary-fixed": "#410002",
+                        "outline": "#8d706d",
+                        "on-surface": "#1c1b1b",
+                        "secondary": "#386569",
+                        "secondary-fixed-dim": "#a0cfd2",
+                        "outline-variant": "#e1bfbb",
+                        "surface-variant": "#e5e2e1",
+                        "on-tertiary-container": "#fffbff",
+                        "on-secondary-fixed-variant": "#1e4d50",
+                        "inverse-on-surface": "#f3f0ef",
+                        "secondary-container": "#b9e8eb",
+                        "on-primary-container": "#fffbff",
+                        "surface": "#fcf9f8",
+                        "primary-container": "#d0423a",
+                        "tertiary-fixed": "#e5e2df",
+                        "surface-bright": "#fcf9f8",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f6f3f2",
+                        "primary-fixed": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#b12b27",
+                        "error": "#ba1a1a",
+                        "primary": "#ae2925",
+                        "surface-container": "#f0eded",
+                        "surface-container-high": "#eae7e7",
+                        "secondary-fixed": "#bcebee",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "inverse-surface": "#313030",
+                        "on-surface-variant": "#59413e",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e5e2e1",
+                        "tertiary": "#5d5c5a",
+                        "background": "#fcf9f8",
+                        "surface-dim": "#dcd9d9",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#1c1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#002022",
+                        "tertiary-container": "#767472",
+                        "on-tertiary-fixed": "#1c1b1a",
+                        "inverse-primary": "#ffb4ab",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#484745"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter-mobile": "16px",
+                        "gutter-desktop": "32px",
+                        "stack-md": "16px",
+                        "stack-xl": "64px",
+                        "margin-desktop": "64px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "20px",
+                        "stack-lg": "32px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased h-screen overflow-hidden flex">
+<!-- SideNavBar -->
+<nav class="fixed left-0 top-0 h-full flex flex-col z-40 docked left-0 h-full w-64 bg-surface dark:bg-inverse-surface bg-surface-container-low dark:bg-surface-container-highest border-r border-surface-variant hidden md:flex">
+<div class="p-gutter-desktop">
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">Host Portal</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Premium Management</p>
+</div>
+<ul class="flex flex-col gap-2 px-4 flex-1 mt-stack-md">
+<!-- Active Tab -->
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-primary font-bold border-r-2 border-primary bg-primary/10" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-md text-label-md">Overview</span>
+</a>
+</li>
+<!-- Inactive Tabs -->
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed-dim/20 transition-colors scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home_work">home_work</span>
+<span class="font-label-md text-label-md">Listings</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed-dim/20 transition-colors scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-md text-label-md">Calendar</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed-dim/20 transition-colors scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="font-label-md text-label-md">Inbox</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed-dim/20 transition-colors scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="bar_chart">bar_chart</span>
+<span class="font-label-md text-label-md">Analytics</span>
+</a>
+</li>
+</ul>
+<div class="p-6 mt-auto">
+<button class="w-full py-3 px-4 rounded-xl border border-outline-variant text-on-surface font-label-md text-label-md hover:bg-surface-variant transition-colors flex items-center justify-center gap-2">
+                Switch to Guest
+            </button>
+<div class="flex items-center gap-3 mt-6">
+<img alt="Host Profile Picture" class="w-10 h-10 rounded-full object-cover border border-surface-variant" data-alt="A close up portrait of a professional woman smiling softly, acting as an avatar in a premium digital dashboard. High-key lighting, soft modern light-mode aesthetic. Deep blacks, pristine whites, vibrant red accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDurZZLsAKjC4yMvi-K88vy-9T1b3H6vRzaD52bf5FcykCZMeeb-p-M3DEid-0Rnq3qT47CH5zrq60T6ZEBnPN5kUky_eXbDXAnc8oGmLgD8nU1_m8vWVoNFlQTW6aXYhHQOeNFAT1kZw9F8G-cf3AXcVN9j0EJyFAIW1bTjtsap-iyaZxDQGFc5MvfxEJl9cWlJpk4UlQ58Qgn5fspatQjeYqC-cS25_hqDFNxrsdCXTbLS9ybokgAmxDuxc2b2wOFgrL9lpWvUVvN"/>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Sarah Jenkins</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Superhost</p>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Content Wrapper -->
+<div class="flex-1 flex flex-col md:ml-64 h-screen overflow-hidden">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center px-gutter-desktop h-16 w-full docked top-0 w-full bg-surface dark:bg-surface-dim shadow-sm dark:shadow-none z-30 flex-shrink-0">
+<div class="flex-1 max-w-md">
+<div class="relative flex items-center w-full h-10 rounded-xl bg-surface-container-low px-3 focus-within:bg-surface-container-lowest focus-within:ring-1 focus-within:ring-primary transition-all">
+<span class="material-symbols-outlined text-on-surface-variant mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none outline-none w-full font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:ring-0" placeholder="Search listings, guests, or messages..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4 ml-auto">
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-secondary-container/50 transition-all Active: opacity-80 transition-opacity duration-200 relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-6 py-2.5 rounded-xl hover:bg-surface-tint transition-colors shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] hidden sm:block">
+                    Create New Listing
+                </button>
+</div>
+</header>
+<!-- Scrollable Content Canvas -->
+<main class="flex-1 overflow-y-auto p-gutter-mobile md:p-gutter-desktop pb-32">
+<div class="max-w-[1280px] mx-auto flex flex-col gap-stack-xl">
+<!-- Greeting -->
+<section>
+<h2 class="font-display-lg text-display-lg text-[#0F172A]">Good morning, Sarah</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2">Here's a summary of your properties today.</p>
+</section>
+<!-- Performance Row (Bento Grid Style) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Earnings Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Monthly Revenue</h3>
+<span class="material-symbols-outlined text-secondary" data-icon="payments">payments</span>
+</div>
+<div class="flex items-end gap-4">
+<span class="font-headline-lg text-headline-lg text-on-surface">$12,450.00</span>
+</div>
+<div class="mt-4 flex items-center gap-2 text-green-600">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+<span class="font-label-sm text-label-sm">+14% vs last month</span>
+</div>
+</div>
+<!-- Occupancy Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] transition-shadow flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2 mb-2">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Occupancy Rate</h3>
+</div>
+<span class="font-headline-lg text-headline-lg text-on-surface">84%</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Across 4 active properties</p>
+</div>
+<!-- Circular Progress Indicator Mock -->
+<div class="relative w-20 h-20">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-variant" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="100, 100" stroke-width="3"></path>
+<path class="text-secondary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="84, 100" stroke-width="3"></path>
+</svg>
+</div>
+</div>
+<!-- Action Items Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] transition-shadow">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="error">error</span>
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Urgent Tasks</h3>
+</div>
+<ul class="flex flex-col gap-3">
+<li class="flex items-center gap-3 bg-surface-container-low p-3 rounded-xl border border-surface-variant">
+<span class="material-symbols-outlined text-secondary" data-icon="login">login</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">2 check-ins today</span>
+</li>
+<li class="flex items-center gap-3 bg-surface-container-low p-3 rounded-xl border border-surface-variant">
+<span class="material-symbols-outlined text-primary" data-icon="mark_email_unread">mark_email_unread</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">1 unread inquiry</span>
+</li>
+</ul>
+</div>
+</section>
+<!-- Listing Management Section -->
+<section class="bg-surface-container-lowest rounded-3xl p-6 border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.05)]">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+<h2 class="font-headline-md text-headline-md text-on-surface">Properties</h2>
+<!-- Tabs -->
+<div class="flex items-center gap-2 bg-surface-container-low p-1 rounded-full w-max">
+<button class="font-label-sm text-label-sm px-4 py-2 rounded-full bg-surface-container-lowest shadow-sm text-on-surface font-bold">All Listings (4)</button>
+<button class="font-label-sm text-label-sm px-4 py-2 rounded-full text-on-surface-variant hover:text-on-surface transition-colors">Drafts (1)</button>
+<button class="font-label-sm text-label-sm px-4 py-2 rounded-full text-on-surface-variant hover:text-on-surface transition-colors">Paused (0)</button>
+</div>
+</div>
+<!-- Interactive Table (Card List for modern feel) -->
+<div class="flex flex-col gap-4">
+<!-- Row 1 -->
+<div class="flex items-center gap-4 p-4 rounded-2xl hover:bg-surface-container-low transition-colors group border border-transparent hover:border-surface-variant">
+<img alt="Beachfront Villa" class="w-16 h-16 rounded-xl object-cover flex-shrink-0" data-alt="A bright, modern beachfront villa exterior during daytime. High-key lighting, soft modern light-mode aesthetic. Minimalist architecture with deep blacks, pristine whites, and a vibrant red accent pillow visible on the patio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFxIeqhi5C24W8wwEEi47ENdqc6kaww7oB9el854FtK_oHG6qyx7Y6FGq4apJW4W-nLkibr77ECWyP9VgPNXeD21wxhxcP_8v93lZmqOd54Sp9fZ1vDjauOBKbkPNaUCYM9bxND_yyjjXT3XSkUYGNl9L-ujz6Dx__v2sMdbWw4AiEacxhjLCZ66nZLxF2s9KCdJLmaQh-s1iSghvBMzh2So42L4VpjDeGsSZxGk6qietlpVWWLHXbiMV-ftsp--r-qwhoEOA55VZJ"/>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-md text-label-md text-on-surface truncate">Modern Beachfront Villa</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Malibu, CA</p>
+</div>
+<div class="hidden md:flex items-center gap-2 w-32">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Active</span>
+</div>
+<div class="hidden sm:flex items-center gap-1 w-24">
+<span class="font-label-md text-label-md text-on-surface">$450</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/nt</span>
+</div>
+<div class="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant" title="Calendar">
+<span class="material-symbols-outlined text-[20px]" data-icon="calendar_month">calendar_month</span>
+</button>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant" title="Edit">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant" title="More options">
+<span class="material-symbols-outlined text-[20px]" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="flex items-center gap-4 p-4 rounded-2xl hover:bg-surface-container-low transition-colors group border border-transparent hover:border-surface-variant">
+<img alt="Luxury Penthouse" class="w-16 h-16 rounded-xl object-cover flex-shrink-0" data-alt="A luxurious interior of a penthouse apartment with floor-to-ceiling windows. High-key lighting, soft modern light-mode aesthetic. Deep blacks in furniture framing, pristine white walls, vibrant red accent chair." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7rJJ8a9Xy4XI8xl_LZZiDyDhMhXGr2qmJyaDezb6ylz9ReJpvcknUKFL8ajPULUIxbyeCWMLn9BoTMvbU589byWrv3CVshX8rkbtT8cEmNfLMqvScEXkOg6-CCpv07w9Qg9ghOjFF1yO3C47b6OCHX6o3vxqtj-D6advl2Kpan_Kl8d66VZIq7w8YEe8uZGoLZn1XTrlF76yKrmr4LTb5R9EgHONziNRtcQcxCAFY4INKNsE89FwyNGYwRaaw-PFHRpZkJLxpQdSl"/>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-md text-label-md text-on-surface truncate">Luxury Penthouse</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Miami, FL</p>
+</div>
+<div class="hidden md:flex items-center gap-2 w-32">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Active</span>
+</div>
+<div class="hidden sm:flex items-center gap-1 w-24">
+<span class="font-label-md text-label-md text-on-surface">$620</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/nt</span>
+</div>
+<div class="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]" data-icon="calendar_month">calendar_month</span>
+</button>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="flex items-center gap-4 p-4 rounded-2xl hover:bg-surface-container-low transition-colors group border border-transparent hover:border-surface-variant">
+<img alt="Charming Cabin" class="w-16 h-16 rounded-xl object-cover flex-shrink-0" data-alt="A modern A-frame cabin nestled in pine trees. High-key lighting, soft modern light-mode aesthetic. Sleek black exterior trims, bright white snow surrounding, subtle vibrant red trim on the door." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs5v9ZcVxTNVczVkgle_PbSUzDEmUlwr8u38Y0gqECWmi9XiKEvn1BnXTsZmcJFFiRF-PHiYESst1QlJXJdgsVAHHBK9-0qr0w2jv2KqUU2stKct3YaixkQU-9Ph_j6GgrP89BctYWr_751J27GUv-3FNydhl_CFD-_fpIa0AjbFkS0ik9NfeUrzYed3Hk63k3leuZfJAd9NNJlthxu3caD5pFpoF1iCC0NZcrDMo1ELd7u_YoKHKuuIbyFGDOcHPfa2k6QUaRi14p"/>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-md text-label-md text-on-surface truncate">Charming Cabin</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Lake Tahoe, CA</p>
+</div>
+<div class="hidden md:flex items-center gap-2 w-32">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Active</span>
+</div>
+<div class="hidden sm:flex items-center gap-1 w-24">
+<span class="font-label-md text-label-md text-on-surface">$280</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/nt</span>
+</div>
+<div class="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]" data-icon="calendar_month">calendar_month</span>
+</button>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Row 4 -->
+<div class="flex items-center gap-4 p-4 rounded-2xl hover:bg-surface-container-low transition-colors group border border-transparent hover:border-surface-variant">
+<img alt="Urban Loft" class="w-16 h-16 rounded-xl object-cover flex-shrink-0" data-alt="An industrial yet refined urban loft apartment interior. High-key lighting, soft modern light-mode aesthetic. Pristine white exposed brick, deep black iron fixtures, vibrant red rug in the center." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOUo4PkA8smm5ROPPILJk0WnPuBHCjLvBZwwzcXxlcqMu2GCzq95D1Amh_o4CNMbhS3CPqKX5GMFvpOSTLboLaWRM7o_L-ClD-Qrg8xT6kL3BFqS9nlmB193IuwlkNjsv87dSDPmtneqRafJ_M9j1EiXR7TBRrWQvt3f4RNVHTNaP1pG5avUhUJ4TxcIfIZEMHB3nZnGIIhWIxRgYkEJiplGFqh6AM8_hRU9pwSm9DChzW-vapfKA2916D-lF8BFhnqJWYt6JpdNC6"/>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-md text-label-md text-on-surface truncate">Urban Loft</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">NYC, NY</p>
+</div>
+<div class="hidden md:flex items-center gap-2 w-32">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Active</span>
+</div>
+<div class="hidden sm:flex items-center gap-1 w-24">
+<span class="font-label-md text-label-md text-on-surface">$350</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/nt</span>
+</div>
+<div class="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]" data-icon="calendar_month">calendar_month</span>
+</button>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-variant text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>

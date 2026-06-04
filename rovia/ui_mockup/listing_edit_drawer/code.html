@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Host Portal - Pricing &amp; Availability Edit</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed-variant": "#8f1013",
+                      "on-secondary-container": "#3c6a6d",
+                      "tertiary-fixed-dim": "#c9c6c3",
+                      "on-primary-fixed": "#410002",
+                      "outline": "#8d706d",
+                      "on-surface": "#1c1b1b",
+                      "secondary": "#386569",
+                      "secondary-fixed-dim": "#a0cfd2",
+                      "outline-variant": "#e1bfbb",
+                      "surface-variant": "#e5e2e1",
+                      "on-tertiary-container": "#fffbff",
+                      "on-secondary-fixed-variant": "#1e4d50",
+                      "inverse-on-surface": "#f3f0ef",
+                      "secondary-container": "#b9e8eb",
+                      "on-primary-container": "#fffbff",
+                      "surface": "#fcf9f8",
+                      "primary-container": "#d0423a",
+                      "tertiary-fixed": "#e5e2df",
+                      "surface-bright": "#fcf9f8",
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#f6f3f2",
+                      "primary-fixed": "#ffdad6",
+                      "on-primary": "#ffffff",
+                      "surface-tint": "#b12b27",
+                      "error": "#ba1a1a",
+                      "primary": "#ae2925",
+                      "surface-container": "#f0eded",
+                      "surface-container-high": "#eae7e7",
+                      "secondary-fixed": "#bcebee",
+                      "primary-fixed-dim": "#ffb4ab",
+                      "inverse-surface": "#313030",
+                      "on-surface-variant": "#59413e",
+                      "on-error-container": "#93000a",
+                      "surface-container-highest": "#e5e2e1",
+                      "tertiary": "#5d5c5a",
+                      "background": "#fcf9f8",
+                      "surface-dim": "#dcd9d9",
+                      "on-secondary": "#ffffff",
+                      "on-background": "#1c1b1b",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed": "#002022",
+                      "tertiary-container": "#767472",
+                      "on-tertiary-fixed": "#1c1b1a",
+                      "inverse-primary": "#ffb4ab",
+                      "on-tertiary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-fixed-variant": "#484745"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter-mobile": "16px",
+                      "gutter-desktop": "32px",
+                      "stack-md": "16px",
+                      "stack-xl": "64px",
+                      "margin-desktop": "64px",
+                      "stack-sm": "8px",
+                      "margin-mobile": "20px",
+                      "stack-lg": "32px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen overflow-hidden">
+<!-- Application Shell Container -->
+<div class="relative min-h-screen w-full flex">
+<!-- SideNavBar -->
+<nav class="bg-surface dark:bg-inverse-surface font-body-md text-body-md docked left-0 h-full w-64 bg-surface-container-low dark:bg-surface-container-highest flat no shadows fixed left-0 top-0 h-full flex flex-col z-40 hidden md:flex">
+<!-- Header Area -->
+<div class="p-6">
+<div class="flex items-center gap-4">
+<img alt="Host Profile Picture" class="w-12 h-12 rounded-full object-cover" data-alt="A professional headshot of a smiling middle-aged man in a tailored grey suit. The lighting is soft and natural, emphasizing approachability and competence. The background is a slightly blurred modern office setting with warm, neutral tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh0t1jRiLtVF4aBHsKgv4DMcmaspz7bOtgJnP9upsTec6yruCJjYtWw5BfEIZe390wEyi1hx_Gg5LYMxzonkd_vRe6FL2_6A6JA4tiv7127i89wt47jg4kuNgH1Rk-xWIxTZ21KGha9thIiCk5xXshbl6d5GAS_c9wCpygxmmZknKPJJxtbJistoRkJbBz05TML52kbdgIkkYsJ9sxJjLp0wvgddQAE0xFn6zCHUkK3VoF2hLLuJxbJIfANB67doZ0EhC5r94u3wGf"/>
+<div>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">Host Portal</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Premium Management</p>
+</div>
+</div>
+</div>
+<!-- Navigation Links -->
+<div class="flex-1 py-4 flex flex-col gap-2">
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant dark:text-surface-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed-dim/20 transition-colors scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Overview</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-primary font-bold border-r-2 border-primary hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed-dim/20 transition-colors scale-95 duration-150 bg-primary/5" href="#">
+<span class="material-symbols-outlined" data-icon="home_work">home_work</span>
+<span>Listings</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant dark:text-surface-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed-dim/20 transition-colors scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span>Calendar</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant dark:text-surface-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed-dim/20 transition-colors scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span>Inbox</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant dark:text-surface-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed-dim/20 transition-colors scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="bar_chart">bar_chart</span>
+<span>Analytics</span>
+</a>
+</div>
+<!-- Footer Area -->
+<div class="p-6">
+<button class="w-full py-3 px-4 rounded-full border border-outline text-on-surface font-label-md text-label-md hover:bg-surface-variant transition-colors">
+                    Switch to Guest
+                </button>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 ml-0 md:ml-64 flex flex-col min-h-screen relative">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface-dim font-label-md text-label-md docked top-0 w-full shadow-sm dark:shadow-none flex justify-between items-center px-gutter-desktop h-16 w-full z-30 fixed top-0 right-0 left-0 md:left-64">
+<div class="flex items-center gap-4">
+<!-- Mobile Menu Button (Visible only on mobile) -->
+<button class="md:hidden p-2 text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<!-- Search Bar (on_left) -->
+<div class="relative w-64 hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm">search</span>
+<input class="w-full pl-10 pr-4 py-2 rounded-xl bg-surface-container-low border-none focus:ring-1 focus:ring-primary focus:bg-surface text-sm" placeholder="Search..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="hidden sm:flex items-center justify-center px-6 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-surface-tint transition-colors shadow-sm">
+                        Create New Listing
+                    </button>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<img alt="User Avatar" class="w-8 h-8 rounded-full object-cover cursor-pointer" data-alt="A professional headshot of a smiling middle-aged man in a tailored grey suit. The lighting is soft and natural, emphasizing approachability and competence. The background is a slightly blurred modern office setting with warm, neutral tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhYirqMb3c8-M5Y7bO7fcT_LUBOScYCTyuCOUTabteNFuB5fZLT2xBEAOU3MdGMfD61nkfwPbvazL0ueGjcwmqY5dUGJjhVok4x8AFE2_dT0wklYqhOQkQGQf5KV7CzAGiowrv7A1s-bqAVLs45A1kwn0yWdQe5Fno1ApE3XHhNcLlxyG6AEsFuPtcb0MzpL4VOoPmz24HFswn2bkJ9i27erKtCUFN6eQr7HS-GBo2oz4l9P_nvYAD_9s4FHTQ6wsyJjTyKxNwhrK-"/>
+</div>
+</div>
+</header>
+<!-- Dashboard Content (Dimmed Background) -->
+<div class="pt-24 px-gutter-mobile md:px-gutter-desktop pb-24 flex-1 overflow-y-auto bg-background transition-all duration-300 pointer-events-none opacity-40">
+<div class="max-w-[1280px] mx-auto">
+<div class="mb-stack-lg flex justify-between items-end">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">Properties</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Manage your listings, pricing, and availability.</p>
+</div>
+<div class="flex gap-4">
+<button class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface font-label-sm text-label-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+                                Filter
+                            </button>
+</div>
+</div>
+<!-- Listings Table (Bento/Card style for modern feel) -->
+<div class="grid grid-cols-1 gap-4">
+<!-- Listing Card 1 (The one being edited) -->
+<div class="bg-surface rounded-xl p-4 flex items-center gap-6 shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-primary/20 relative overflow-hidden">
+<div class="w-32 h-24 rounded-lg overflow-hidden shrink-0">
+<img alt="Modern Beachfront Villa" class="w-full h-full object-cover" data-alt="A luxurious modern beachfront villa at sunset. The architecture features clean lines, expansive glass windows, and a large wooden deck overlooking a calm ocean. The sky is painted in warm hues of orange and pink, casting a soft glow on the minimalist exterior." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANw7gHePvChJWc_6h2uvFUe35j38cM7NZhnviKrFJ1SfwJDTh6as1fGofrqudBNQ6KAWO6VIMguJIjWiley-_lTnwws03116vsAsBhxw0R3AyonG22o_71nWpIrBZtZI3_s7zhb920iBU2A8Wwn6SGJ7Z_L03RebjYOXkQwRnSOQ8gzY4s4Np3ZDWrI2tXDGHVdQnhaUoUfUDPsE6w73Xbk-e5O_pskxgqOsJSWbyCfNAlRMHwUB44u78VWU0Oc4sMK7GhOdKgS1_A"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-label-md text-label-md text-on-surface font-bold">Modern Beachfront Villa</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span> Malibu, CA
+                                        </p>
+</div>
+<span class="px-2 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px] uppercase tracking-wider">Active</span>
+</div>
+<div class="flex items-center gap-6 mt-4 pt-4 border-t border-surface-container-high">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Base Price</p>
+<p class="font-body-md text-body-md text-on-surface font-semibold">$450 <span class="text-xs font-normal text-on-surface-variant">/night</span></p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Next Booking</p>
+<p class="font-body-md text-body-md text-on-surface font-semibold">Oct 12 - Oct 15</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Occupancy</p>
+<p class="font-body-md text-body-md text-on-surface font-semibold">85% <span class="text-xs font-normal text-on-surface-variant">(30d)</span></p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<button class="p-2 rounded-full hover:bg-surface-container text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="p-2 rounded-full hover:bg-surface-container text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Listing Card 2 -->
+<div class="bg-surface rounded-xl p-4 flex items-center gap-6 shadow-[0px_4px_20px_rgba(0,0,0,0.05)] opacity-50">
+<div class="w-32 h-24 rounded-lg overflow-hidden shrink-0">
+<img alt="Cozy Mountain Cabin" class="w-full h-full object-cover" data-alt="A cozy, rustic wooden cabin nestled in a snowy mountain landscape. Smoke gently billows from a stone chimney. Warm, golden light spills from the windows onto the snow, contrasting with the cool blue twilight of the surrounding pine forest." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT38SIN22hln5VfTfQZR3jw6k3aLjOfnBhY0pJx-uobnJRLkUNxvqomPg9TCvrs1HTmnGA-fK8W2Yhz7cMSJKVt8qp7t_HFV-FlvBTTdMnMl65UjlaH7FoSQIRAypKINVYlDvGKF0SH9y_jK8RhlDyjGiOU7OrjPiYfBPlggMgvvGu2N6UmEL8nVGVri6f4s6HIA6RZNUtSppe7LexQroMzTM4MwMbtjti_M3QqtAes69rUQAYp6nfQC7tvHR81JpXVVOky86qaMnk"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-label-md text-label-md text-on-surface font-bold">Cozy Pine Cabin</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span> Aspen, CO
+                                        </p>
+</div>
+<span class="px-2 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px] uppercase tracking-wider">Active</span>
+</div>
+<div class="flex items-center gap-6 mt-4 pt-4 border-t border-surface-container-high">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Base Price</p>
+<p class="font-body-md text-body-md text-on-surface font-semibold">$220 <span class="text-xs font-normal text-on-surface-variant">/night</span></p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Next Booking</p>
+<p class="font-body-md text-body-md text-on-surface font-semibold">Oct 20 - Oct 25</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Occupancy</p>
+<p class="font-body-md text-body-md text-on-surface font-semibold">62% <span class="text-xs font-normal text-on-surface-variant">(30d)</span></p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<button class="p-2 rounded-full text-surface-variant">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="p-2 rounded-full text-surface-variant">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Overlay Background for Drawer -->
+<div class="fixed inset-0 bg-on-surface/20 z-40 transition-opacity duration-300"></div>
+<!-- Edit Flyout Drawer (Sliding from Right) -->
+<aside class="fixed top-0 right-0 h-full w-full max-w-[480px] bg-surface shadow-2xl z-50 flex flex-col transform translate-x-0 transition-transform duration-300 ease-in-out border-l border-outline-variant/30">
+<!-- Drawer Header -->
+<div class="px-6 py-6 border-b border-surface-container-high flex justify-between items-center bg-surface-bright">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">Quick Edit</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Modern Beachfront Villa</p>
+</div>
+<button class="p-2 rounded-full hover:bg-surface-container-high text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Drawer Content -->
+<div class="flex-1 overflow-y-auto p-6 space-y-8 bg-background">
+<!-- Section: Nightly Price -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2 font-semibold">Nightly Price</label>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Set your base nightly rate before fees and taxes.</p>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 font-body-lg text-body-lg text-on-surface-variant">$</span>
+<input class="w-full pl-8 pr-4 py-3 rounded-xl bg-surface-container-low border-none focus:ring-1 focus:ring-primary focus:bg-surface text-lg font-semibold text-on-surface transition-all" type="number" value="450"/>
+</div>
+</div>
+<hr class="border-surface-container-high"/>
+<!-- Section: Calendar Override -->
+<div>
+<div class="flex justify-between items-center mb-4">
+<label class="block font-label-md text-label-md text-on-surface font-semibold">Calendar Override</label>
+<button class="text-primary font-label-sm text-label-sm hover:underline">Clear Dates</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Select specific dates to block availability or set custom pricing.</p>
+<!-- Mini Calendar Component -->
+<div class="bg-surface rounded-xl p-4 shadow-sm border border-surface-container-high">
+<!-- Month Header -->
+<div class="flex justify-between items-center mb-4">
+<button class="p-1 rounded-full hover:bg-surface-container-low text-on-surface-variant"><span class="material-symbols-outlined text-sm">chevron_left</span></button>
+<span class="font-label-md text-label-md text-on-surface font-bold">October 2023</span>
+<button class="p-1 rounded-full hover:bg-surface-container-low text-on-surface-variant"><span class="material-symbols-outlined text-sm">chevron_right</span></button>
+</div>
+<!-- Days of Week -->
+<div class="grid grid-cols-7 gap-1 text-center mb-2">
+<div class="text-[10px] font-semibold text-on-surface-variant uppercase tracking-wider">Su</div>
+<div class="text-[10px] font-semibold text-on-surface-variant uppercase tracking-wider">Mo</div>
+<div class="text-[10px] font-semibold text-on-surface-variant uppercase tracking-wider">Tu</div>
+<div class="text-[10px] font-semibold text-on-surface-variant uppercase tracking-wider">We</div>
+<div class="text-[10px] font-semibold text-on-surface-variant uppercase tracking-wider">Th</div>
+<div class="text-[10px] font-semibold text-on-surface-variant uppercase tracking-wider">Fr</div>
+<div class="text-[10px] font-semibold text-on-surface-variant uppercase tracking-wider">Sa</div>
+</div>
+<!-- Calendar Grid -->
+<div class="grid grid-cols-7 gap-1 text-center text-sm">
+<!-- Empty slots for previous month -->
+<div class="p-2 text-surface-variant">27</div>
+<div class="p-2 text-surface-variant">28</div>
+<div class="p-2 text-surface-variant">29</div>
+<div class="p-2 text-surface-variant">30</div>
+<!-- Active Month Days -->
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">1</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">2</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">3</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">4</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">5</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">6</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">7</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">8</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">9</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">10</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">11</div>
+<!-- Selected Date Range (e.g. Blocked out) -->
+<div class="p-2 bg-primary/10 text-primary rounded-l-lg cursor-pointer font-semibold relative after:content-[''] after:absolute after:bottom-1 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-primary after:rounded-full">12</div>
+<div class="p-2 bg-primary/10 text-primary cursor-pointer font-semibold">13</div>
+<div class="p-2 bg-primary/10 text-primary cursor-pointer font-semibold">14</div>
+<div class="p-2 bg-primary/10 text-primary rounded-r-lg cursor-pointer font-semibold">15</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">16</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">17</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">18</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">19</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">20</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">21</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">22</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">23</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">24</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">25</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">26</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">27</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">28</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">29</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">30</div>
+<div class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">31</div>
+</div>
+<div class="mt-4 pt-4 border-t border-surface-container-low flex justify-between items-center text-xs">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="w-3 h-3 rounded-full bg-primary/20 block"></span> Blocked
+                                </div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="w-3 h-3 rounded-full border border-outline-variant block"></span> Available
+                                </div>
+</div>
+</div>
+</div>
+<hr class="border-surface-container-high"/>
+<!-- Section: Instant Book Toggle -->
+<div class="flex justify-between items-start">
+<div class="pr-6">
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1">Instant Book</label>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Guests who meet your requirements can book instantly. Others will need to send a request.</p>
+</div>
+<!-- Toggle Switch (ON state) -->
+<div class="relative inline-block w-12 h-6 align-middle select-none transition duration-200 ease-in mt-1 shrink-0">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 border-primary appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out translate-x-6 right-0" id="toggle1" name="toggle" style="box-shadow: 0 1px 3px rgba(0,0,0,0.1);" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary cursor-pointer transition-colors duration-200 ease-in-out" for="toggle1"></label>
+</div>
+</div>
+</div>
+<!-- Drawer Footer Actions -->
+<div class="p-6 border-t border-surface-container-high bg-surface flex justify-end gap-3 mt-auto">
+<button class="px-6 py-3 rounded-xl border border-outline text-on-surface font-label-md text-label-md hover:bg-surface-variant transition-colors min-w-[120px]">
+                        Cancel
+                    </button>
+<button class="px-6 py-3 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-surface-tint transition-colors shadow-sm min-w-[120px]">
+                        Save Changes
+                    </button>
+</div>
+</aside>
+</main>
+</div>
+<!-- Inline styling for toggle to avoid heavy custom CSS if possible, though Tailwind classes usually suffice. 
+         Added tiny inline style on toggle input for the visual 'knob' effect. -->
+<style>
+        /* Custom toggle styles to perfectly match design system radius and behavior without external plugins */
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #ae2925; /* primary */
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #ae2925; /* primary */
+        }
+        .toggle-checkbox {
+            right: 24px; /* w-12 (48px) - w-6 (24px) */
+            border-color: #e5e2e1; /* surface-variant */
+            border-width: 1px;
+        }
+        .toggle-label {
+            background-color: #dcd9d9; /* surface-dim */
+        }
+        /* Custom scrollbar for drawer */
+        aside ::-webkit-scrollbar {
+            width: 6px;
+        }
+        aside ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        aside ::-webkit-scrollbar-thumb {
+            background-color: #c9c6c3;
+            border-radius: 20px;
+        }
+    </style>
+</body></html>

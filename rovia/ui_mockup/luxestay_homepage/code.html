@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LuxeStay - Premium Stays</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#d0423a",
+                    "primary-fixed-dim": "#ffb4ab",
+                    "on-tertiary-fixed": "#1c1b1a",
+                    "surface-variant": "#e5e2e1",
+                    "tertiary-fixed": "#e5e2df",
+                    "secondary-fixed-dim": "#a0cfd2",
+                    "outline-variant": "#e1bfbb",
+                    "surface": "#fcf9f8",
+                    "inverse-on-surface": "#f3f0ef",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#002022",
+                    "on-secondary-fixed-variant": "#1e4d50",
+                    "on-secondary-container": "#3c6a6d",
+                    "on-primary-container": "#fffbff",
+                    "surface-container-low": "#f6f3f2",
+                    "surface-bright": "#fcf9f8",
+                    "surface-dim": "#dcd9d9",
+                    "on-primary-fixed-variant": "#8f1013",
+                    "tertiary": "#5d5c5a",
+                    "on-tertiary-container": "#fffbff",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#386569",
+                    "secondary-container": "#b9e8eb",
+                    "surface-container-high": "#eae7e7",
+                    "on-background": "#1c1b1b",
+                    "on-surface": "#1c1b1b",
+                    "primary": "#ae2925",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#ffdad6",
+                    "on-primary-fixed": "#410002",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#b12b27",
+                    "tertiary-fixed-dim": "#c9c6c3",
+                    "on-tertiary-fixed-variant": "#484745",
+                    "on-surface-variant": "#59413e",
+                    "background": "#fcf9f8",
+                    "inverse-primary": "#ffb4ab",
+                    "outline": "#8d706d",
+                    "secondary-fixed": "#bcebee",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#767472",
+                    "inverse-surface": "#313030",
+                    "surface-container": "#f0eded",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px",
+                    "2xl": "1rem"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "gutter-desktop": "32px",
+                    "gutter-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "20px",
+                    "stack-sm": "8px",
+                    "stack-lg": "32px",
+                    "stack-xl": "64px",
+                    "stack-md": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "label-md": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "label-sm": [
+                            "Inter"
+                    ],
+                    "headline-lg-mobile": [
+                            "Inter"
+                    ],
+                    "display-lg": [
+                            "Inter"
+                    ],
+                    "body-sm": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "28px",
+                            {
+                                    "lineHeight": "36px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "56px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-sm": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .shadow-soft {
+            box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        .shadow-soft-hover:hover {
+            box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-[1440px] mx-auto bg-surface dark:bg-surface-container shadow-sm">
+<!-- Logo -->
+<div class="flex items-center">
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed-dim">LuxeStay</span>
+</div>
+<!-- Center Search Pill (Hidden on mobile for space, replace with simpler icon if needed, but keeping as requested for desktop) -->
+<div class="hidden md:flex items-center bg-surface-container-lowest border border-surface-container shadow-soft rounded-full px-4 py-2 hover:shadow-md transition-shadow cursor-pointer">
+<div class="px-4 border-r border-surface-container">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Where</span>
+</div>
+<div class="px-4 border-r border-surface-container">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Dates</span>
+</div>
+<div class="px-4 text-on-surface-variant flex items-center gap-3">
+<span class="font-body-sm text-body-sm">Guests</span>
+<button class="bg-primary hover:bg-surface-tint text-on-primary w-8 h-8 rounded-full flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="search" style="font-variation-settings: 'FILL' 1;">search</span>
+</button>
+</div>
+</div>
+<!-- Right Actions -->
+<div class="flex items-center gap-4">
+<a class="hidden md:block font-label-md text-label-md text-on-surface font-semibold hover:bg-surface-container-low px-4 py-2 rounded-full transition-colors" href="#">Become a host</a>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-low flex items-center justify-center transition-colors text-on-surface">
+<span class="material-symbols-outlined" data-icon="language">language</span>
+</button>
+<button class="flex items-center gap-2 border border-surface-container hover:shadow-soft rounded-full p-2 pl-3 transition-shadow bg-surface-container-lowest">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="menu">menu</span>
+<span class="material-symbols-outlined text-on-surface-variant text-3xl" data-icon="account_circle" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+</button>
+</div>
+</header>
+<main class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg">
+<!-- Category Bar -->
+<div class="flex items-center gap-8 overflow-x-auto no-scrollbar pb-4 mb-stack-md border-b border-surface-container-high">
+<button class="flex flex-col items-center gap-2 min-w-max text-primary border-b-2 border-primary pb-2">
+<span class="material-symbols-outlined text-2xl" data-icon="beach_access">beach_access</span>
+<span class="font-label-sm text-label-sm font-semibold">Beachfront</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-max text-on-surface-variant hover:text-on-surface hover:border-b-2 hover:border-surface-variant pb-2 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="cabin">cabin</span>
+<span class="font-label-sm text-label-sm">Cabins</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-max text-on-surface-variant hover:text-on-surface hover:border-b-2 hover:border-surface-variant pb-2 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="local_fire_department">local_fire_department</span>
+<span class="font-label-sm text-label-sm">Trending</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-max text-on-surface-variant hover:text-on-surface hover:border-b-2 hover:border-surface-variant pb-2 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="pool">pool</span>
+<span class="font-label-sm text-label-sm">Amazing Pools</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-max text-on-surface-variant hover:text-on-surface hover:border-b-2 hover:border-surface-variant pb-2 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="castle">castle</span>
+<span class="font-label-sm text-label-sm">Mansions</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-max text-on-surface-variant hover:text-on-surface hover:border-b-2 hover:border-surface-variant pb-2 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="forest">forest</span>
+<span class="font-label-sm text-label-sm">Countryside</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-max text-on-surface-variant hover:text-on-surface hover:border-b-2 hover:border-surface-variant pb-2 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="downhill_skiing">downhill_skiing</span>
+<span class="font-label-sm text-label-sm">Skiing</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-max text-on-surface-variant hover:text-on-surface hover:border-b-2 hover:border-surface-variant pb-2 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="sailing">sailing</span>
+<span class="font-label-sm text-label-sm">Boats</span>
+</button>
+</div>
+<!-- Property Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-gutter-desktop mt-stack-lg">
+<!-- Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-stack-sm bg-surface-container">
+<img alt="Luxury beachfront villa exterior" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A luxurious beachfront modern villa exterior at golden hour. The home features expansive glass walls reflecting the setting sun, sleek minimalist architecture, and a pristine infinity pool blending into the ocean horizon. High-end, sophisticated light-mode aesthetic with warm glowing sunlight, deep blue ocean accents, and lush green palm silhouettes. The mood is tranquil, exclusive, and breathtakingly beautiful." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjUpztwd1mA9OUn0EH93mWRe9v9_wGqbj4ogbCCTJSjjJsWxAsdaMxi35XWxXjqMStc9THRWH209qNlmpUv5kTM0HH8EP4YxkB7I3RUfJxpF5WGi32VA4Z-yZG2tGKX2QHEE0HpnvkhZnwxxEO2bxIe1FvxLa1B8M6d5kDO6iSCoiY3r_-PTFFy2c26Q4ZDQ_91H9tVkE-Ldm8_uSz9xyO9g9mf--sL1dmymuq__nDGHNdNRXzcVlr8822frRVMdjLlgZ1Zdo2vKuz"/>
+<button class="absolute top-3 right-3 text-on-primary hover:scale-110 transition-transform drop-shadow-md">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">Malibu, California</h3>
+<div class="flex items-center gap-1 text-on-surface">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-sm text-body-sm">4.95</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">3,000 miles away</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Oct 22 – 27</p>
+<p class="font-body-md text-body-md text-on-surface"><span class="font-semibold">$450</span> night</p>
+</div>
+<!-- Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-stack-sm bg-surface-container">
+<img alt="Modern coastal home interior" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="An expansive, bright modern coastal living room interior. Sunlight streams through floor-to-ceiling windows revealing a spectacular ocean view. The decor is minimalist and elegant, featuring plush white sofas, light oak wood flooring, and subtle earthy accents. High-key lighting creates a pristine, airy light-mode sanctuary feel. The atmosphere is serene, high-end, and immaculately clean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4Vjb8lyzyxqEDu9uhTGS42xEV7IJUMp8fv4TEjlLrDwAGjY9J6AICcoyYRhJYR_G0AlyM1VV2h2GSoZYkW9HY1ypupiGLQcTRKPhgTlNMbjqu2brY3cqayYbC0Jexkk59FMpwCWfJoC1AUXN8zxZLISo0Zxl4Wo_N7Oq7TJ7ck_xGpvd4hvudk0H3q0Cbf-oxNWEVQaZmXVH_tgokNFZiw3_B7VGhIug3kkgNwdSOpBibIgqaZrKhwWIHt1hx60D548f5Wt16ison"/>
+<button class="absolute top-3 right-3 text-on-primary hover:scale-110 transition-transform drop-shadow-md">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">Maui, Hawaii</h3>
+<div class="flex items-center gap-1 text-on-surface">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-sm text-body-sm">4.98</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">2,500 miles away</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Nov 1 – 6</p>
+<p class="font-body-md text-body-md text-on-surface"><span class="font-semibold">$620</span> night</p>
+</div>
+<!-- Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-stack-sm bg-surface-container">
+<img alt="Oceanfront architectural house" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A stunning architectural beach house nestled on a rugged coastline, shot during a bright, clear day. The home boasts sharp, contemporary lines, expansive teak decking, and direct access to a private sandy cove. The water is a brilliant turquoise, contrasting with the bright white sand and modern structure. The scene is bright, luxurious, and evokes a sense of secluded tropical paradise in a high-end, modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAskz_wAiABf5QA3QHCmmIhSl23cNlT_citrPBMJMEFd1vijqweKY9pfrhSOqyTMOpgJmvBxYTOEUZkrVOCPghCdABj1rrVrszJpH4Dk8MouA0uxk8Rz--hULluFdO9jyARjL4UxzA4cr-Y71gMZ_3ucam7ldHE6lk_0s5VcZr6YKotBiITu5e-EgZ33zQ3ud10UoKNSkMK5q7ueEn926hY_exz9EVJ4_M9k8suOKUOE088bjyhFK_6RDl4p5kRZhf5qLGUn4pfFax"/>
+<button class="absolute top-3 right-3 text-on-primary hover:scale-110 transition-transform drop-shadow-md">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">Tulum, Mexico</h3>
+<div class="flex items-center gap-1 text-on-surface">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-sm text-body-sm">4.85</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">1,200 miles away</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Dec 10 – 15</p>
+<p class="font-body-md text-body-md text-on-surface"><span class="font-semibold">$350</span> night</p>
+</div>
+<!-- Card 4 -->
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-stack-sm bg-surface-container">
+<img alt="Luxury pool overlooking beach" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A breathtaking view from a luxury cliffside infinity pool looking down onto a pristine white sand beach. The water in the pool perfectly matches the azure ocean beyond. White lounge chairs and subtle tropical landscaping frame the foreground. The lighting is bright, clear, and perfectly balanced, creating a high-end luxury resort feel with a clean, light-mode visual style. The mood is utterly relaxing and exclusive." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBr9bVzoGBcvY8KZrkOytUiswxNnOXx-WTvXjy7R90w9iLjMIRr_QNWkj4uVbuD9mm6xFYd0trPpIpz5KAlI_oWts_eQQy05fsZhtqLwvVES0XJMl5fMcBHDJtf4q-JNEL2HtnCkypdPTXokEC_yVvj5h9aZqc6HVaztZGTAKq4pl-_7j3od9Cx7vHjK3BFUgytxGDL1OYqsTT-II2HB12a3Y812kuxyR7mj_ISZbVotExiPlQn8Ip5h2lDcz15HnJx4Xq655RM-Pqv"/>
+<button class="absolute top-3 right-3 text-on-primary hover:scale-110 transition-transform drop-shadow-md">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">Santorini, Greece</h3>
+<div class="flex items-center gap-1 text-on-surface">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-sm text-body-sm">4.99</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">6,500 miles away</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Sep 5 – 12</p>
+<p class="font-body-md text-body-md text-on-surface"><span class="font-semibold">$850</span> night</p>
+</div>
+<!-- Card 5 -->
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-stack-sm bg-surface-container">
+<img alt="Bright spacious apartment interior" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A brightly lit, spacious modern living area with panoramic windows offering a stunning coastal view. The interior design features contemporary minimalist furniture in neutral tones, contrasting with the vibrant blue of the sea outside. Light bounces off polished concrete floors, creating a clean, airy, and sophisticated atmosphere. The visual aesthetic is premium, calm, and perfectly aligned with a luxury travel platform's light-mode styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM2ydBYZ3y-FVawAt4Nle0y_9tube6twtfz9VX-eLn1Ixao-G7IMEkoO1DQ6ggbGKPajb8aO6l0zH1mLJIjzSobShimlpgU9N-uZT9jC0AZmb0_CgNoXRpk2doe8Z6pBtXWMpbGFgHQGwK2mK8ipho0Dja-o2hsfJrX6aAoj_qnE5wmHM9NzF4GN4vWGgagPFfUNy1oX7DSEHaq_U8ToJF5Nw6R6bamx7PpWMPHRhwTIF7BF26wp4cqOgUsm6k0zL1O-pMo_owy_Vz"/>
+<button class="absolute top-3 right-3 text-on-primary hover:scale-110 transition-transform drop-shadow-md">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">Miami, Florida</h3>
+<div class="flex items-center gap-1 text-on-surface">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-sm text-body-sm">4.90</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">800 miles away</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Jan 15 – 20</p>
+<p class="font-body-md text-body-md text-on-surface"><span class="font-semibold">$400</span> night</p>
+</div>
+<!-- Card 6 -->
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-stack-sm bg-surface-container">
+<img alt="Beautiful house exterior near water" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A gorgeous, sprawling contemporary estate situated directly on a calm bay at dusk. The home features warm interior lighting that spills out onto extensive wooden terraces and a perfectly manicured lawn leading to the water's edge. The sky is a soft, twilight gradient of pink and light blue, creating a highly premium, serene, and welcoming mood. The image feels aspirational, polished, and beautifully composed for a luxury listing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_HSx2GO947WH7XaSSk13Ls0Y4NzDmlCo_TfVr2cDALAgE7tvKcukJvH2u2xgQ_SI1Nis8lBiLOuFpemlcOz43pNGjCOAVgxlDy8YoHElkHj9n0zDuNZZMB4hlZ6dDXEmYViaV1CJhEb4hoD_Lg46xgr6VBuVOjW6pdDMGPVhI356vh61MXG_gjMXfYKMC2euzNdbrohiciodmqqvBpEOuFEnEvqAX4VqSfxCcmJ0d2BOtkQa14p71XOlcpC2hshezImYIwJaEPzMs"/>
+<button class="absolute top-3 right-3 text-on-primary hover:scale-110 transition-transform drop-shadow-md">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">Sydney, Australia</h3>
+<div class="flex items-center gap-1 text-on-surface">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-sm text-body-sm">4.97</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">7,500 miles away</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Feb 10 – 17</p>
+<p class="font-body-md text-body-md text-on-surface"><span class="font-semibold">$550</span> night</p>
+</div>
+<!-- Card 7 -->
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-stack-sm bg-surface-container">
+<img alt="Tropical resort style home" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A luxurious, open-air tropical home surrounded by lush, vibrant greenery. The architecture features natural materials like bamboo, thatch, and polished stone, seamlessly blending indoor and outdoor living spaces. A private lagoon-style pool sparkles in the bright, dappled sunlight. The overall feel is a high-end, eco-luxury retreat in a bright, inviting light-mode style. The atmosphere is exotic, peaceful, and premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtO0bNV39PhSFYb78Qx4hlH5Zi-NDLcsd6GWAXwZAR7U3PkAPL0OBwQRH2v6aSHx8a-GsNP9hfwnXOHPSkoyYkcecI38x7-b-BwBznBhO3Zi9ycSnLXXxQTTAU3T1lhMoJU4Ue_QXT3kFLiPeKBiNBiL182ZTJqXQSu__gcrdz1Ea2yZighuP7rsOXPy37FkxAPuUrxPCvAMy3NjVWeJk-hG-16uXwj8ah0WiVBN5KN75bqggDoMNxvRIRDWXICRRi2HHQ8aVIzrN5"/>
+<button class="absolute top-3 right-3 text-on-primary hover:scale-110 transition-transform drop-shadow-md">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">Bali, Indonesia</h3>
+<div class="flex items-center gap-1 text-on-surface">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-sm text-body-sm">4.92</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">8,200 miles away</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Mar 5 – 12</p>
+<p class="font-body-md text-body-md text-on-surface"><span class="font-semibold">$280</span> night</p>
+</div>
+<!-- Card 8 -->
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-stack-sm bg-surface-container">
+<img alt="Modern house exterior with pool" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A pristine, ultra-modern, white architectural home captured under a clear, bright blue sky. The property features a striking geometric design, expansive glass windows, and a rectangular, bright blue swimming pool reflecting the sky. The surrounding landscaping is minimal and manicured, emphasizing a clean, contemporary, high-end sanctuary aesthetic. The lighting is crisp and even, perfectly suited for a premium real estate or travel platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtf3wIKlbOx1moW-VfRzoSEenNs2RNCE4imUXrforgNSfYGJ0KVpgWkPkkAOSYHw85o48TwRoWfnbeZZKVL2C73W3Ma4zsPBYMemnH4gIAbzCiXFdTFycV2IwtBG7jh1CJxo-OrxxYb_HczjxNbElJKxO8V3g7vdOzzhHNSLUeakW8co7Ui4rGDGJ8YhetZscSGhS5eQt_ArEdsO3CX4RnGHv7XDsP3wUM4iHpOcdtkcqqeTTUzR5vRt7Z2z67gxwrJ5b312Ch49-s"/>
+<button class="absolute top-3 right-3 text-on-primary hover:scale-110 transition-transform drop-shadow-md">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">Ibiza, Spain</h3>
+<div class="flex items-center gap-1 text-on-surface">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-sm text-body-sm">4.88</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">5,400 miles away</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-1">May 20 – 25</p>
+<p class="font-body-md text-body-md text-on-surface"><span class="font-semibold">$700</span> night</p>
+</div>
+</div>
+<div class="flex justify-center mt-stack-xl">
+<button class="font-label-md text-label-md font-bold text-on-surface border border-on-surface px-6 py-3 rounded-xl hover:bg-surface-container-low transition-colors shadow-soft">
+                Show more
+            </button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-xl px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-base bg-surface-container-lowest dark:bg-inverse-surface border-t border-outline-variant">
+<div class="flex flex-col md:flex-row items-center gap-4">
+<span class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">© 2024 LuxeStay Inc. All rights reserved.</span>
+<div class="flex items-center gap-4">
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim underline decoration-2 transition-opacity opacity-100 hover:opacity-80" href="#">Privacy</a>
+<span class="text-on-surface-variant hidden md:inline">·</span>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim underline decoration-2 transition-opacity opacity-100 hover:opacity-80" href="#">Terms</a>
+<span class="text-on-surface-variant hidden md:inline">·</span>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim underline decoration-2 transition-opacity opacity-100 hover:opacity-80" href="#">Sitemap</a>
+<span class="text-on-surface-variant hidden md:inline">·</span>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim underline decoration-2 transition-opacity opacity-100 hover:opacity-80" href="#">Destinations</a>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-4 md:mt-0">
+<button class="flex items-center gap-2 text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="language">language</span>
+<span class="font-label-sm text-label-sm font-semibold">English (US)</span>
+</button>
+<button class="flex items-center gap-1 text-on-surface hover:text-primary transition-colors font-label-sm text-label-sm font-semibold">
+                $ USD
+            </button>
+</div>
+</footer>
+</body></html>
